@@ -1,0 +1,21 @@
+{
+  "name": "qbtc",
+  "version": "0.1.0",
+  "description": "Prototype de blockchain type Bitcoin resistante au quantique (ML-DSA-65, SHA3-256)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "@noble/post-quantum": "0.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
